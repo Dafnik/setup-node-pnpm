@@ -13,7 +13,7 @@
 
 ## Reporting a Vulnerability
 
-If you believe you've identified a security vulnerability in `setup-node-pnpm` (a bug that allows something to happen that shouldn't be possible), you can reach us at <security@dafnik.me>.
+If you believe you've identified a security vulnerability in `setup-node-pnpm` (a bug that allows something to happen that shouldn't be possible), you can reach us at <security@dafnik.dev>.
 
 You will receive a response from us within 48 hours. If the issue is confirmed, we will release a patch as soon as possible depending on complexity but likely within a few days.
 
